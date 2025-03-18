@@ -52,10 +52,10 @@ CAs provide certificates in any of the above formats. Learn how to install a cer
 next chapter.
 
 **Convert PFX to PEM**
-	`1# Konwersja`
-		`openssl pkcs12 -in guest2.pfx -out guest2.pem -nodes`
-	`2# Export samego certa`
-		`openssl x509 -in guest2.pem -out guest2-cert.pem`
-	`3# Export samego klucza`
-		`openssl rsa -in guest1.pem -out guest1-key.pem`
+1. Konwersja
+openssl pkcs12 -in guest2.pfx -out guest2.pem -nodes
+2# Export samego certa
+openssl x509 -in guest2.pem -out guest2-cert.pem
+3# Export samego klucza
+openssl rsa -in guest1.pem -out guest1-key.pem
 
