@@ -51,9 +51,8 @@ CAs provide certificates in any of the above formats. Learn how to install a cer
 next chapter.
 
 **Convert PFX to PEM**
-1. Convert only [after convert you have all in one (certy+key+chain)]
+1. Convert only [after convert you have all in one (cert+key+chain)]
 > openssl pkcs12 -in cert.pfx -out cert_all_in.pem -nodes 
-
 2. Export only cert
 > openssl x509 -in cert_all_in.pem -out cert_only.pem
 3. Export only key 
