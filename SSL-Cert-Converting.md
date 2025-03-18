@@ -43,7 +43,7 @@ The DER certificates are in binary form, contained in .der or .cer files. These 
 Convert DER to PEM
 openssl x509 -inform der -in certificate.cer -out certificate.pem
 
-**PKCS#12 Format**
+# **PKCS#12 Format**
 ###################
 The PKCS#12 certificates are in binary form, contained in .pfx or .p12 files.
 The PKCS#12 can store the server certificate, the intermediate certificate and the private key in a single .pfx file with
