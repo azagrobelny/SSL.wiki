@@ -51,7 +51,7 @@ password protection. These certificates are mainly used on the Windows platform.
 CAs provide certificates in any of the above formats. Learn how to install a certificate on different web servers in the
 next chapter.
 
-`Convert PFX to PEM `
+**Convert PFX to PEM**
 	`1# Konwersja`
 		`openssl pkcs12 -in guest2.pfx -out guest2.pem -nodes`
 	`2# Export samego certa`
