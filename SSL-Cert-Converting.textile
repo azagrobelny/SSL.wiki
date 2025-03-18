@@ -1,8 +1,5 @@
 
 ![Cert Topology](https://github.com/user-attachments/assets/8b80e7f1-ba48-48d2-a6e7-0df331b8104f)
-***
-
-
 ## PEM Format
 The certificate file types can be .pem, .crt, .cer, or .key. The .pem file can include the server certificate, the
 certificate and the private key in a single file. The server certificate and intermediate certificate can also be in a
