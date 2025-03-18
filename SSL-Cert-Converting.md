@@ -52,11 +52,11 @@ next chapter.
 
 **Convert PFX to PEM**
 1. Konwersja: 
-> `openssl pkcs12 -in guest2.pfx -out guest2.pem -nodes`
+> openssl pkcs12 -in cert.pfx -out cert_all_in.pem -nodes
 2. Export samego certa
-> `openssl x509 -in guest2.pem -out guest2-cert.pem`
+> openssl x509 -in cert_all_in.pem -out cert_only.pem
 3. Export samego klucza 
-> openssl rsa -in guest1.pem -out guest1-key.pem
+> openssl rsa -in cert_all_in.pem -out key_only.pem
 
 
 
